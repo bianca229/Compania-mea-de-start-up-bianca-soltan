@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - PulseReach Marketing</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #1a252f; color: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #00d2d3; text-decoration: none; }
+        nav ul { list-style: none; display: flex; gap: 12px; flex-wrap: wrap; }
+        nav a { color: #fff; text-decoration: none; font-size: 0.95rem; padding: 6px 10px; border-radius: 4px; transition: 0.3s; }
+        nav a:hover, nav a.active { background-color: #00d2d3; color: #1a252f; font-weight: bold; }
+        main { flex: 1; max-width: 1100px; width: 90%; margin: 30px auto; background: #fff; padding: 35px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        h1 { color: #1a252f; margin-bottom: 15px; }
+        p { line-height: 1.6; margin-bottom: 15px; }
+        form { display: flex; flex-direction: column; gap: 12px; max-width: 500px; margin-top: 20px; }
+        label { font-weight: bold; }
+        input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
+        .btn { background-color: #00d2d3; color: #1a252f; padding: 12px 24px; font-weight: bold; border-radius: 5px; border: none; cursor: pointer; transition: 0.3s; font-size: 1rem; }
+        .btn:hover { background-color: #01a3a4; color: #fff; }
+        footer { background-color: #1a252f; color: #bbb; text-align: center; padding: 15px; margin-top: auto; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">PulseReach</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Intro</a></li>
+                <li><a href="despre.html">Despre Noi</a></li>
+                <li><a href="servicii.html">Servicii</a></li>
+                <li><a href="tarife.html">Tarife</a></li>
+                <li><a href="portofoliu.html">Portofoliu</a></li>
+                <li><a href="echipa.html">Echipa</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contactează-ne</h1>
+        <p>Ești pregătit să duci afacerea ta la următorul nivel? Completează formularul de mai jos pentru o sesiune gratuită de consultanță de 30 de minute sau vizitează-ne la sediul nostru din București, Bulevardul Dacia nr. 45.</p>
+        
+        <form onsubmit="event.preventDefault(); alert('Mesajul a fost trimis cu succes! Vă vom contacta în curând.'); this.reset();">
+            <label for="nume">Nume complet:</label>
+            <input type="text" id="nume" required placeholder="Ex: Maria Popa">
+
+            <label for="email">Adresă de Email:</label>
+            <input type="email" id="email" required placeholder="Ex: maria@companie.ro">
+
+            <label for="mesaj">Detalii proiect:</label>
+            <textarea id="mesaj" rows="4" required placeholder="Descrie pe scurt obiectivele afacerii tale..."></textarea>
+
+            <button type="submit" class="btn">Trimite Mesajul</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PulseReach Marketing SRL. Email: contact@pulsereach.ro | Tel: 0722 000 000</p>
+    </footer>
+</body>
+</html>
