@@ -1,63 +1,18 @@
 <!DOCTYPE html>
-<html lang="ro">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Echipa - PulseReach Marketing</title>
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { background-color: #f4f7f6; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
-        header { background-color: #1a252f; color: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-        .logo { font-size: 1.5rem; font-weight: bold; color: #00d2d3; text-decoration: none; }
-        nav ul { list-style: none; display: flex; gap: 12px; flex-wrap: wrap; }
-        nav a { color: #fff; text-decoration: none; font-size: 0.95rem; padding: 6px 10px; border-radius: 4px; transition: 0.3s; }
-        nav a:hover, nav a.active { background-color: #00d2d3; color: #1a252f; font-weight: bold; }
-        main { flex: 1; max-width: 1100px; width: 90%; margin: 30px auto; background: #fff; padding: 35px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
-        h1, h3 { color: #1a252f; margin-bottom: 10px; }
-        p { line-height: 1.6; margin-bottom: 15px; }
-        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 25px; text-align: center; }
-        .member-card { background: #f9fbfb; padding: 25px; border-radius: 8px; border-top: 4px solid #00d2d3; }
-        .member-card img { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; margin-bottom: 15px; }
-        footer { background-color: #1a252f; color: #bbb; text-align: center; padding: 15px; margin-top: auto; font-size: 0.9rem; }
-    </style>
-</head>
+<html lang="ro"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echipa | PixelPulse Marketing</title><link rel="stylesheet" href="style.css"></head>
 <body>
-    <header>
-        <a href="index.html" class="logo">PulseReach</a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Intro</a></li>
-                <li><a href="despre.html">Despre Noi</a></li>
-                <li><a href="servicii.html">Servicii</a></li>
-                <li><a href="tarife.html">Tarife</a></li>
-                <li><a href="portofoliu.html">Portofoliu</a></li>
-                <li><a href="echipa.html" class="active">Echipa</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <h1>Echipa Noastră de Specialiști</h1>
-        <p>În spatele fiecărei campanii de succes se află o echipă multidisciplinară formată din economiști, creativi și analiști de date. Îmbinăm gândirea analitică cu creativitatea pentru a livra rezultate măsurabile.</p>
-        
-        <div class="grid-2">
-            <div class="member-card">
-                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Elena Popescu">
-                <h3>Elena Popescu</h3>
-                <p><strong>CEO & Fondator</strong><br>Specialist în strategie de business și analiză financiară de marketing.</p>
-            </div>
-            <div class="member-card">
-                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Andrei Ionescu">
-                <h3>Andrei Ionescu</h3>
-                <p><strong>Head of Performance Ads</strong><br>Expert certificat Google Ads și optimizarea ratelor de conversie.</p>
-            </div>
-        </div>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 PulseReach Marketing SRL. Toate drepturile rezervate.</p>
-    </footer>
-</body>
-</html>
+<header><div class="logo">Pixel<span>Pulse</span></div>
+<nav><a href="index.html">Acasă</a><a href="despre.html">Despre noi</a><a href="servicii.html">Servicii</a><a href="echipa.html" class="on">Echipa</a><a href="preturi.html">Prețuri</a><a href="portofoliu.html">Portofoliu</a><a href="testimoniale.html">Testimoniale</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<h1>Echipa PixelPulse</h1>
+<p>Suntem o echipă mică, dar pasionată, în care fiecare membru aduce o abilitate diferită.</p>
+<div class="grid">
+<div class="card"><img src="https://picsum.photos/seed/p1/600/380" alt="Andrei"><h3>Andrei Popescu</h3><p>CEO & strateg de marketing</p></div>
+<div class="card"><img src="https://picsum.photos/seed/p2/600/380" alt="Maria"><h3>Maria Ionescu</h3><p>Social media & conținut</p></div>
+<div class="card"><img src="https://picsum.photos/seed/p3/600/380" alt="Radu"><h3>Radu Dumitru</h3><p>Analist de date & publicitate</p></div>
+</div>
+</main>
+<footer><p>© 2026 PixelPulse Marketing – Compania mea de start-up</p><p>contact@pixelpulse.ro · +40 700 000 000 · București</p></footer>
+<script src="script.js"></script>
+</body></html>
