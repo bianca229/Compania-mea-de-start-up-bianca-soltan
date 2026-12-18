@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:Segoe UI,Arial,sans-serif;color:#222;background:#f6f4ff;line-height:1.6}
+header{background:#3b1f8f;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.logo{font-size:1.5rem;font-weight:700}.logo span{color:#ff9f1c}
+nav a{color:#fff;text-decoration:none;margin-right:12px;font-size:.95rem}
+nav a:hover,nav a.on{color:#ff9f1c}
+main{max-width:1000px;margin:auto;padding:24px 16px}
+h1{color:#3b1f8f;margin-bottom:12px}h2{margin:20px 0 12px;color:#3b1f8f}
+p{margin-bottom:12px}
+.hero{text-align:center;background:linear-gradient(135deg,#3b1f8f,#8e44ad);color:#fff;padding:60px 20px;border-radius:14px}
+.hero h1{color:#fff;font-size:2.4rem}
+.btn{display:inline-block;background:#ff9f1c;color:#222;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:700;margin-top:10px}
+.btn:hover{background:#ffb84d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:16px}
+.card{background:#fff;padding:16px;border-radius:12px;box-shadow:0 2px 8px #0002}
+img{max-width:100%;border-radius:10px;display:block;margin-bottom:10px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:center}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:10px;border:1px solid #ddd;text-align:center}
+th{background:#3b1f8f;color:#fff}
+tr:nth-child(even){background:#f0ebff}
+.carousel{position:relative;overflow:hidden;max-width:640px;margin:20px auto;border-radius:12px;background:#fff}
+.slides{display:flex;transition:transform .5s}
+figure{min-width:100%;padding:10px}
+figcaption{text-align:center;font-weight:600}
+.carousel button{position:absolute;top:40%;background:#3b1f8fcc;color:#fff;border:0;font-size:2rem;padding:4px 14px;cursor:pointer}
+.prev{left:0}.next{right:0}
+footer{background:#222;color:#ddd;text-align:center;padding:16px;font-size:.9rem;margin-top:30px}
+footer p{margin:2px}
